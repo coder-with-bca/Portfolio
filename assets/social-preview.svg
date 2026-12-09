@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Akash Maurya (Akki) — Coder With BCA developer portfolio">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050911" />
+      <stop offset="55%" stop-color="#08111f" />
+      <stop offset="100%" stop-color="#0a192c" />
+    </linearGradient>
+    <radialGradient id="cyanGlow" cx="78%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#5cd6f5" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#7ef0c1" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#050911" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mintGlow" cx="15%" cy="85%" r="45%">
+      <stop offset="0%" stop-color="#7ef0c1" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#050911" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5cd6f5" />
+      <stop offset="100%" stop-color="#7ef0c1" />
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#5cd6f5" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <rect width="1200" height="630" fill="url(#grid)" />
+  <rect width="1200" height="630" fill="url(#cyanGlow)" />
+  <rect width="1200" height="630" fill="url(#mintGlow)" />
+
+  <!-- Subtle frame -->
+  <rect x="28" y="28" width="1144" height="574" rx="24" fill="none" stroke="#5cd6f5" stroke-opacity="0.18" stroke-width="1.5" />
+
+  <!-- Eyebrow pill -->
+  <rect x="76" y="88" width="320" height="38" rx="19" fill="#0d1c30" stroke="#5cd6f5" stroke-opacity="0.35" stroke-width="1.2" />
+  <circle cx="102" cy="107" r="5" fill="#7ef0c1" />
+  <text x="118" y="113" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="600" letter-spacing="1.8" fill="#7ef0c1">CODER WITH BCA · PORTFOLIO</text>
+
+  <!-- Main Heading -->
+  <text x="76" y="220" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="76" font-weight="800" letter-spacing="-1.5" fill="#eef6ff">Akash Maurya</text>
+  <text x="76" y="294" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="56" font-weight="800" letter-spacing="-1" fill="url(#accentText)">(Akki)</text>
+
+  <!-- Tagline -->
+  <text x="76" y="365" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="26" font-weight="500" fill="#c3d4e6">Student developer &amp; tech creator.</text>
+  <text x="76" y="405" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="24" font-weight="400" fill="#9fb2c7">Learning in public by building things people can use.</text>
+
+  <!-- Project chips -->
+  <g transform="translate(76, 462)">
+    <rect x="0" y="0" width="178" height="42" rx="10" fill="#0e1e33" stroke="#5cd6f5" stroke-opacity="0.35" />
+    <text x="20" y="27" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="600" fill="#eef6ff">Wukong Typing</text>
+
+    <rect x="194" y="0" width="140" height="42" rx="10" fill="#0e1e33" stroke="#7ef0c1" stroke-opacity="0.35" />
+    <text x="216" y="27" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="600" fill="#eef6ff">HabitLoop</text>
+
+    <rect x="350" y="0" width="166" height="42" rx="10" fill="#0e1e33" stroke="#5cd6f5" stroke-opacity="0.35" />
+    <text x="372" y="27" font-family="'JetBrains Mono', Consolas, monospace" font-size="15" font-weight="600" fill="#eef6ff">Crazy E-Book</text>
+  </g>
+
+  <!-- URL footer -->
+  <text x="76" y="560" font-family="'JetBrains Mono', Consolas, monospace" font-size="16" fill="#5cd6f5">coder-with-bca.github.io/Portfolio/</text>
+
+  <!-- Right-side orbital rings & Coder With BCA logo -->
+  <g transform="translate(930, 315)">
+    <circle r="196" fill="none" stroke="#5cd6f5" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="10 10" />
+    <circle r="164" fill="none" stroke="#7ef0c1" stroke-opacity="0.28" stroke-width="2" />
+    <path d="M -164 0 A 164 164 0 0 1 116 -116" fill="none" stroke="#5cd6f5" stroke-width="3.5" stroke-linecap="round" />
+    <circle cx="116" cy="-116" r="6" fill="#7ef0c1" />
+    <image href="coder-with-bca-logo.png" x="-132" y="-132" width="264" height="264" />
+  </g>
+</svg>

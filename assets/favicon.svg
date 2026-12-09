@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Coder With BCA">
+  <defs>
+    <radialGradient id="bg" cx="38%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#193b6b" />
+      <stop offset="65%" stop-color="#0b1830" />
+      <stop offset="100%" stop-color="#060c18" />
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" fill="none" stroke="#5cd6f5" stroke-opacity="0.45" stroke-width="1.5" />
+  <path d="M18 18c-3.5 0-4.5 2-4.5 5v4.5c0 2.5-1.5 3.8-3.5 4.5 2 .7 3.5 2 3.5 4.5V41c0 3 1 5 4.5 5" fill="none" stroke="#eef6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M46 18c3.5 0 4.5 2 4.5 5v4.5c0 2.5 1.5 3.8 3.5 4.5-2 .7-3.5 2-3.5 4.5V41c0 3-1 5-4.5 5" fill="none" stroke="#eef6ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 23l9 7-9 7" fill="none" stroke="#eef6ff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="31" y="39" width="11" height="4.2" rx="2.1" fill="#5cd6f5" />
+</svg>
