@@ -607,6 +607,10 @@ h1 {
   border-color: rgba(247, 201, 110, 0.34);
 }
 
+.project-wide {
+  grid-column: 1 / -1;
+}
+
 @media (hover: hover) {
   .project-card:hover {
     transform: translateY(-4px);
